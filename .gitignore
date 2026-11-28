@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+.env.*
+token
+audit.log
+audit.log.*
+*.db
+*.tmp
+.DS_Store
