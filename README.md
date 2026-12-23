@@ -26,7 +26,7 @@ Zero-dependency Python CLI and HTTP daemon (`v2.1.0`) relaying KDE Konsole sessi
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/konsole-relay.git
+git clone https://github.com/NullAITech/konsole-relay.git
 cd konsole-relay
 
 # Provision a local 0600 bearer token (>= 32 non-whitespace chars)
